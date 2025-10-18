@@ -1,0 +1,209 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f0f0f0;
+}
+
+.frame1 {
+  width: 310px;   /* ширина */
+  height: 370px;  /* высота */
+  background: radial-gradient(circle, #6E2121 0%, #320808 100%); /* для наглядности */
+  display: flex;  /* чтобы удобно выравнивать содержимое */
+  justify-content: top; /* горизонтальное выравнивание */
+  align-items: center;     /* вертикальное выравнивание */
+  margin: 10px; /* отступы между фреймами */
+  flex-direction: column;
+  line-height: 0px;
+  
+}
+
+.frame1-1 {
+	margin-top: 30px;
+	line-height: 0px; 
+	display: flex;
+	flex-direction: column;
+	justify-content: center; /* горизонтальное выравнивание */
+	align-items: center; 
+}
+
+p {
+  margin: 0;
+  line-height: 1; /* или 0, если нужно совсем без интервала */
+}
+
+.text{
+	font-family: Roboto Slab, serif;
+	font-size: 17px;
+	color: #E8CA76; /* цвет текста */
+}
+
+.frame1-2 {
+	margin: 20px;
+	line-height: 0px; 
+	display: flex;
+	flex-direction: column;
+	justify-content: center; /* горизонтальное выравнивание */
+	align-items: center; 
+}
+
+.text1 {
+	font-family: Roboto Slab, serif;
+	font-size: 11px;
+	color: #E8CA76; /* цвет текста */
+}
+
+.my-image {
+  width: 200px;   /* ширина */
+  object-fit: cover; /* чтобы картинка не искажалась */
+  margin-bottom: 20px;
+}
+
+/* Основная кнопка */
+.gold-button1 {
+  width: 64px;
+  height: 35px;
+  background: linear-gradient(45deg, #827142 0%, #E8CA76 51%, #827142 100%);
+  color: #551a1a;
+  font-family: "Arial", sans-serif;
+  font-weight: bold;
+  font-size: 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: inset 0 0 4px rgba(255,255,255,0.3),
+              0 2px 4px rgba(0,0,0,0.3);
+  transition: all 0.25s ease;
+}
+
+/* Эффект наведения */
+.gold-button1:hover {
+  background: linear-gradient(45deg, #827142 0%, #E8CA76 51%, #827142 100%);
+  transform: translateY(-2px);
+  box-shadow: inset 0 0 6px rgba(255,255,255,0.4),
+              0 4px 6px rgba(0,0,0,0.4);
+}
+
+/* Эффект нажатия */
+.gold-button1:active {
+  transform: translateY(1px);
+  box-shadow: inset 0 0 4px rgba(0,0,0,0.5);
+}
+
+
+.frame2 {
+  width: 310px;   /* ширина */
+  height: 370px;  /* высота */
+  background-color: #4C1313; /* для наглядности */
+  display: flex;  /* чтобы удобно выравнивать содержимое */
+  justify-content: top; /* горизонтальное выравнивание */
+  align-items: center;     /* вертикальное выравнивание */
+  margin: 10px; /* отступы между фреймами */
+  flex-direction: column;
+  line-height: 0px;
+}
+
+.text2{
+	font-family: Roboto Slab, serif;
+	font-size: 17px;
+	font-weight: bold;
+	color: #E8CA76; /* цвет текста */
+	text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.text2-1 {
+	font-family: Roboto Slab, serif;
+	font-size: 11px;
+	font-weight: bold;
+	color: #E8CA76; /* цвет текста */
+	text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.my-image2 {
+  width: 200px;   /* ширина */
+  object-fit: cover; /* чтобы картинка не искажалась */
+  margin-bottom: 20px;
+}
+
+.gold-button2 {
+  width: 64px;
+  height: 35px;
+  background-color: #E8CA76;
+  color: #551a1a;
+  font-family: "Arial", sans-serif;
+  font-weight: bold;
+  font-size: 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+  transition: all 0.25s ease;
+}
+
+/* Эффект наведения */
+.gold-button2:hover {
+	background-color: #FFEFC2;
+	transform: translateY(-2px);
+}
+
+/* Эффект нажатия */
+.gold-button2:active {
+	background-color: #C39E35;
+	transform: translateY(1px);
+}
+
+.frame3 {
+  width: 310px;   /* ширина */
+  height: 370px;  /* высота */
+  background-color: #4C1313; /* для наглядности */
+  display: flex;  /* чтобы удобно выравнивать содержимое */
+  align-items: center;     /* вертикальное выравнивание */
+  margin: 10px; /* отступы между фреймами */
+  flex-direction: column;
+}
+
+.text3{
+	font-family: helvetica;
+	font-size: 16px;
+	font-weight: bold;
+	color: #E8CA76; /* цвет текста */
+}
+
+.text3-1 {
+	font-family: helvetica;
+	font-size: 10px;
+	font-weight: bold;
+	color: #E8CA76; /* цвет текста */
+}
+
+.my-image3 {
+  width: 200px;   /* ширина */
+  object-fit: cover; /* чтобы картинка не искажалась */
+  margin-bottom: 20px;
+}
+
+.gold-button3 {
+  width: 64px;
+  height: 35px;
+  background-color: #E8CA76;
+  color: #551a1a;
+  font-family: "Arial", sans-serif;
+  font-weight: bold;
+  font-size: 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* Эффект наведения */
+.gold-button3:hover {
+	background-color: #E9B931;
+}
+
+/* Эффект нажатия */
+.gold-button3:active {
+	background-color: #C39E35;
+	transform: translateY(1px);
+}
